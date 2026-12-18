@@ -1,0 +1,461 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Pappu Kumar Yadav, freelance full-stack web developer and final-year B.Tech IT student.">
+<title>Pappu Kumar Yadav | Full-Stack Web Developer</title>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f2fa">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#10101c">
+<meta property="og:title" content="Pappu Kumar Yadav | Full-Stack Web Developer">
+<meta property="og:description" content="Explore Pappu Kumar Yadav’s developer profile, skills and featured project, Campus Connect.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%235941cd'/%3E%3Cpath d='M11 25V8h6a5 5 0 0 1 0 10h-6' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<style>
+/* Theme variables */
+:root {
+  color-scheme:light;
+  --bg:#f2f2fa; --card:white; --ink:#191931; --muted:#54566d;
+  --accent:#5941cd; --on:white; --soft:#efecff; --line:#e3e2ef;
+  --veil:#14132d66;
+}
+[data-theme="dark"] {
+  color-scheme:dark;
+  --bg:#10101c; --card:#1b1b2e; --ink:#faf9ff; --muted:#c1c1d7;
+  --accent:#b9abff; --on:#201748; --soft:#322c55; --line:#393951;
+  --veil:#060611aa;
+}
+/* Base */
+* { box-sizing:border-box }
+body {
+  margin:0; min-height:100vh; min-height:100svh; display:grid; place-items:center;
+  padding:24px 16px; background:radial-gradient(ellipse at top,#9577ff20,transparent 65%),var(--bg); color:var(--ink);
+  font:16px/1.5 system-ui,sans-serif;
+}
+body,article,dialog,button,a,li,#toast {
+  transition:background-color .3s,color .3s,border-color .3s,transform .2s;
+}
+h1,h2,p,ul { margin:0 }
+button,a {
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  min-height:44px; min-width:44px; padding:0 10px; border:1px solid var(--line);
+  border-radius:12px; background:var(--card); color:var(--ink);
+  font:600 14px system-ui,sans-serif; cursor:pointer; text-decoration:none;
+}
+[hidden] { display:none }
+button:hover,a:hover { background:var(--soft); color:var(--accent) }
+:focus-visible { outline:3px solid var(--accent); outline-offset:3px }
+svg { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round }
+/* Profile */
+main { width:min(100%,544px); min-width:0 }
+article,dialog {
+  background:var(--card); color:var(--ink); border:1px solid var(--line);
+  border-radius:20px; text-align:center;
+  box-shadow:0 4px 12px #19134408,0 24px 60px -18px #19134436;
+}
+article {
+  position:relative; isolation:isolate; overflow:hidden;
+  padding:44px clamp(12px,4vw,28px) 20px;
+}
+article::before {
+  content:""; position:absolute; inset:0 0 auto; height:96px; z-index:-1;
+  background:repeating-radial-gradient(ellipse at 50% 130%,transparent 0 12px, #ffffff45 13px 14px,transparent 15px 21px),linear-gradient(115deg,#4533bc,#9473fb 56%,#6045d4);
+}
+.theme { border-radius:50% }
+article .theme { position:absolute; top:14px; right:14px }
+[data-theme="dark"] .moon, :root:not([data-theme="dark"]) .sun { display:none }
+.avatar {
+  width:106px; margin:0 auto 8px; position:relative; border:5px solid var(--card);
+  border-radius:50%; color:white; font:bold 44px/96px system-ui;
+  background:linear-gradient(140deg,#896bff,#4130a9); box-shadow:0 6px 18px #37258022;
+}
+h1 { font-size:34px; letter-spacing:-1px; line-height:1.2 }
+strong { display:block; color:var(--accent); margin:5px 0 }
+p,nav a { color:var(--muted); font-size:14px; text-wrap:balance }
+#avatar-img { position:absolute; inset:0; width:100%; height:100%; border-radius:50%; object-fit:cover }
+ul,nav,.actions,dialog header,.buttons,.location,.status,.project {
+  display:flex; align-items:center; justify-content:center; gap:8px;
+}
+.status {
+  display:inline-flex; background:#dcfce7; color:#14532d; border-radius:30px;
+  font-size:12px; font-weight:600; padding:5px 11px; margin:4px auto 12px;
+}
+[data-theme="dark"] .status { background:#163e34; color:#aeffd7 }
+.status::before,li::before {
+  content:""; width:7px; height:7px; flex:none; border-radius:50%; background:currentColor;
+}
+.status::before { background:#16a363; animation:pulse 2s infinite }
+@keyframes pulse { 70%,100% { box-shadow:0 0 0 7px #16a36300 } 0% { box-shadow:0 0 0 0 #16a36380 } }
+#bio { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden }
+#bio.expanded { display:block }
+#more { border:0; color:var(--accent) }
+.location { margin:9px 0 14px; font-size:13px; gap:4px }
+.location svg { width:16px }
+ul { list-style:none; padding:0; flex-wrap:wrap }
+li {
+  display:flex; align-items:center; gap:6px; padding:7px 12px; border-radius:30px;
+  background:var(--soft); color:var(--accent); font:600 13px/1.5 system-ui;
+}
+li::before { width:5px; height:5px }
+.project {
+  text-align:left; margin:18px 0; padding:12px; border:1px solid var(--line);
+  background:linear-gradient(110deg,var(--soft),transparent); border-radius:16px;
+}
+.project svg { width:44px; height:44px; flex:none; stroke:none }
+.project small { display:block; color:var(--accent); text-transform:uppercase; letter-spacing:1px; font:bold 10px system-ui }
+.project h2 { font-size:16px }
+.project p { font-size:13px }
+.project a { margin-left:auto; color:var(--accent) }
+.buttons button { flex:1; padding:0 4px; min-height:48px }
+#open { background:var(--accent); color:var(--on); border:none }
+#open:hover { filter:brightness(1.09) }
+nav { margin-top:16px; gap:12px }
+nav a { width:44px; color:var(--muted) }
+nav a:hover,li:hover { transform:translateY(-3px); color:var(--on); background:var(--accent) }
+footer { text-align:center; font-size:12px; margin-top:14px; color:var(--muted) }
+@media(hover:hover) and (pointer:fine) and (any-pointer:fine) {
+  main:hover article { transform:translateY(-3px) }
+}
+@media(any-pointer:coarse) { main:hover article { transform:none } }
+@media(prefers-reduced-motion:no-preference) {
+  article > :not(.theme) { animation:enter .35s backwards }
+  article > #bio { animation-delay:.06s }
+  article > .location,article > ul { animation-delay:.12s }
+  article > .project { animation-delay:.18s }
+  article > .buttons,article > nav { animation-delay:.24s }
+}
+@media(max-width:420px) {
+  .project svg { display:none }
+  .project { padding:9px; gap:4px }
+  .project p { font-size:12px }
+  .buttons button { font-size:13px; gap:4px }
+  .buttons svg { width:16px }
+}
+/* Sharing dialog */
+dialog { width:min(380px,100%); padding:0; max-height:95dvh }
+dialog[open] { animation:enter .2s ease-out }
+@keyframes enter { from { opacity:0; transform:scale(.96) } }
+dialog::backdrop { background:var(--veil); backdrop-filter:blur(5px) }
+body:has(dialog[open]) { overflow:hidden }
+.panel { padding:18px 18px calc(22px + env(safe-area-inset-bottom)) }
+h2 { margin-right:auto; font-size:19px }
+canvas {
+  display:block; width:min(100%,260px); height:auto; margin:18px auto;
+  background:white; border-radius:14px; box-shadow:0 5px 22px #15113922;
+  image-rendering:pixelated;
+}
+#caption:not(:empty) { margin:18px 0 }
+.actions button { flex:1 0 auto; padding:0 7px; font-size:13px }
+#copy { background:var(--accent); color:var(--on) }
+#toast { background:var(--soft); color:var(--accent); border-radius:10px }
+#toast:not(:empty) { padding:8px; margin-top:10px }
+textarea { position:fixed; left:-9999px }
+/* Mobile sheet and motion preferences */
+@media(max-width:479px) {
+  dialog { max-width:100%; margin:auto 0 0; border-radius:20px 20px 0 0 }
+  .actions { display:grid }
+}
+@media(max-width:370px) {
+  li { padding:6px 8px; font-size:12px }
+  .buttons { flex-direction:column; align-items:stretch }
+  h2 { font-size:16px }
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,dialog[open] { animation:none !important; transition:none !important }
+  main:hover article,nav a:hover,li:hover { transform:none }
+}
+</style>
+</head>
+<body>
+<main>
+  <article aria-labelledby="name">
+    <button class="theme" aria-label="Dark mode" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path class="moon" d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/>
+        <g class="sun"><circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>
+        </g>
+      </svg>
+    </button>
+    <header>
+      <div class="avatar"><span aria-hidden="true"></span><img id="avatar-img" alt="Pappu Kumar Yadav" hidden></div>
+      <h1 id="name"></h1>
+      <strong></strong>
+      <p class="status">Open to work and freelance projects</p>
+    </header>
+    <p id="bio"></p>
+    <button id="more" hidden aria-controls="bio" aria-expanded="false">More</button>
+    <p class="location">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span></span>
+    </p>
+    <ul aria-label="Technical skills"></ul>
+    <section class="project" aria-labelledby="project-title">
+      <svg viewBox="0 0 44 44" aria-hidden="true">
+        <rect width="44" height="44" rx="12" fill="#5840cf"/>
+        <path d="M5 18 22 10 39 18 22 26Z M12 24v6q10 7 20 0v-6l-10 5Z" fill="white"/>
+        <path d="M36 20v9" stroke="#ffe59b" stroke-width="2.5"/>
+      </svg>
+      <div><small>Featured project</small><h2 id="project-title"></h2><p></p></div>
+      <a id="view" target="_blank" rel="noopener noreferrer">View ↗</a>
+    </section>
+    <div class="buttons">
+    <button id="open" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/>
+        <circle cx="18" cy="19" r="3"/><path d="M9 10.5l6-4m-6 7 6 4"/>
+      </svg>
+      Share Profile
+    </button>
+      <button id="save">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0m3-14v6m-3-3h6"/></svg>
+        Save Contact
+      </button>
+    </div>
+    <nav aria-label="Contact">
+      <a id="github" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none">
+          <path d="M12 1a11 11 0 0 0-3.5 21.43c.55.1.75-.24.75-.53v-2.06c-3.06.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.68.07-.67.07-.67 1.1.08 1.68 1.14 1.68 1.14.98 1.68 2.57 1.19 3.2.91.1-.71.39-1.19.7-1.46-2.44-.28-5-1.22-5-5.44 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .92-.3 3.03 1.13a10.5 10.5 0 0 1 5.5 0c2.1-1.43 3.02-1.13 3.02-1.13.6 1.51.22 2.63.11 2.91.7.77 1.13 1.75 1.13 2.95 0 4.23-2.57 5.16-5.02 5.43.4.34.75 1.01.75 2.05v3.01c0 .29.2.64.76.53A11 11 0 0 0 12 1Z"/>
+        </svg>
+      </a>
+      <a id="linkedin" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none">
+          <circle cx="4" cy="5" r="2.2"/><path d="M2 9h4v13H2zm7 0h4v2q1-2.5 4.3-2.5 5 0 5 6V22h-4.2v-7q0-3-2.4-3Q13 12 13 15v7H9Z"/>
+        </svg>
+      </a>
+      <a id="email" aria-label="Email" title="Email" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+      </a>
+    </nav>
+  </article>
+  <footer></footer>
+</main>
+<dialog aria-labelledby="title">
+  <div class="panel">
+    <header>
+      <h2 id="title">Share my profile</h2>
+      <button id="close" autofocus aria-label="Close dialog">✕</button>
+    </header>
+    <canvas hidden role="img" aria-label="QR code for Pappu Kumar Yadav’s LinkedIn profile"></canvas>
+    <p id="caption"></p>
+    <div class="actions">
+      <button id="copy">Copy Link</button>
+      <button id="share" hidden>Share…</button>
+      <button id="download" hidden>Download QR</button>
+    </div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </div>
+</dialog>
+<script>
+const CONFIG = {
+  name:"Pappu Kumar Yadav", role:"Full-Stack Web Developer",
+  photo:"imageee.jpeg",
+  skills:["Next.js","TypeScript","Node.js"],
+  bio:"Final-year B.Tech IT student building full-stack apps with Next.js, TypeScript, and Node.js. Freelancing and open to placements.",
+  location:"Greater Noida, India",
+  links:{
+    github:"https://github.com/PYadav70",
+    linkedin:"https://www.linkedin.com/in/pappu-kumar-yadav-492b412b1/",
+    email:"technoyadav1234@gmail.com"
+  },
+  project:{
+    title:"Campus Connect", description:"A campus networking app",
+    url:"https://campusconnectwithmeclient.onrender.com/auth"
+  },
+  vCard:{version:"3.0", filename:"contact.vcf"}
+};
+const PROFILE_URL = CONFIG.links.linkedin;
+const $ = selector => document.querySelector(selector);
+const dialog = $("dialog");
+const canvas = $("canvas");
+$("#linkedin").href = PROFILE_URL;
+
+// Populate profile and optional photo.
+$("#name").textContent = CONFIG.name;
+$("strong").textContent = CONFIG.role;
+$("#bio").textContent = CONFIG.bio;
+$(".location span").textContent = CONFIG.location;
+$(".avatar span").textContent = CONFIG.name[0];
+const photo = $("#avatar-img");
+photo.alt = CONFIG.name;
+photo.addEventListener("load", () => photo.hidden = false);
+photo.addEventListener("error", () => photo.hidden = true);
+if (CONFIG.photo.trim()) photo.src = CONFIG.photo;
+for (const skill of CONFIG.skills) {
+  const item = document.createElement("li");
+  item.textContent = skill;
+  $("ul").append(item);
+}
+$("#github").href = CONFIG.links.github;
+$("#email").href = "mailto:" + CONFIG.links.email;
+$("#project-title").textContent = CONFIG.project.title;
+$(".project p").textContent = CONFIG.project.description;
+$("#view").href = CONFIG.project.url;
+$("footer").textContent = "© 2026 " + CONFIG.name;
+
+const bio = $("#bio"), more = $("#more");
+function checkBio() {
+  const expanded = bio.classList.contains("expanded");
+  const twoLines = 2 * parseFloat(getComputedStyle(bio).lineHeight);
+  more.hidden = bio.scrollHeight <= Math.ceil(twoLines);
+  if (expanded && more.hidden) {
+    bio.classList.remove("expanded");
+    more.textContent = "More";
+    more.setAttribute("aria-expanded", "false");
+  }
+}
+new ResizeObserver(checkBio).observe(bio);
+more.addEventListener("click", () => {
+  const expanded = bio.classList.toggle("expanded");
+  more.textContent = expanded ? "Less" : "More";
+  more.setAttribute("aria-expanded", String(expanded));
+  checkBio();
+});
+
+// Save a UTF-8 vCard with CRLF line endings.
+$("#save").addEventListener("click", () => {
+  const [given, middle, family] = CONFIG.name.split(" ");
+  const lines = [
+    "BEGIN:VCARD", "VERSION:" + CONFIG.vCard.version,
+    ["N:" + family, given, middle, "", ""].join(";"), "FN:" + CONFIG.name,
+    "TITLE:" + CONFIG.role, "EMAIL;TYPE=INTERNET:" + CONFIG.links.email,
+    "URL:" + PROFILE_URL, "END:VCARD", ""
+  ];
+  const file = new Blob([lines.join("\r\n")], {type:"text/vcard;charset=utf-8"});
+  const a = document.createElement("a");
+  a.download = CONFIG.vCard.filename;
+  a.href = URL.createObjectURL(file);
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 30000);
+});
+
+// Keep a second theme control inside the modal's focus boundary.
+const theme = $(".theme");
+$("#close").before(theme.cloneNode(true));
+const system = matchMedia("(prefers-color-scheme: dark)");
+let choice;
+try { choice = localStorage.getItem("profile-theme"); } catch {}
+function applyTheme() {
+  const dark = choice ? choice === "dark" : system.matches;
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  document.querySelectorAll(".theme").forEach(button =>
+    button.setAttribute("aria-pressed", String(dark)));
+}
+document.querySelectorAll(".theme").forEach(button => {
+  button.addEventListener("click", () => {
+    choice = button.getAttribute("aria-pressed") === "true" ? "light" : "dark";
+    applyTheme();
+    try { localStorage.setItem("profile-theme", choice); } catch {}
+  });
+});
+system.addEventListener("change", applyTheme);
+applyTheme();
+
+// Paint integer-sized modules with a four-module white border.
+function drawQR() {
+  const qr = qrcode(0, "M");
+  qr.addData(PROFILE_URL);
+  qr.make();
+  const n = qr.getModuleCount(), scale = 20;
+  canvas.width = canvas.height = (n + 8) * scale;
+  const ctx = canvas.getContext("2d");
+  ctx.fillStyle = "white";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = "black";
+  for (let y = 0; y < n; y++) {
+    for (let x = 0; x < n; x++) {
+      if (qr.isDark(y, x)) ctx.fillRect((x+4)*scale, (y+4)*scale, scale, scale);
+    }
+  }
+  canvas.hidden = $("#download").hidden = false;
+}
+
+let timer;
+function notify(message) {
+  clearTimeout(timer);
+  $("#toast").textContent = message;
+  timer = setTimeout(() => $("#toast").textContent = "", 2000);
+}
+
+// The deferred QR script can still be downloading when the card becomes usable.
+let qrPending = true;
+function updateQR() {
+  if (!canvas.hidden) return;
+  if (qrPending && typeof qrcode !== "function") {
+    $("#caption").textContent = "Loading QR code…";
+    return;
+  }
+  try {
+    drawQR();
+    $("#caption").textContent = "Scan to open my professional profile";
+  } catch {
+    $("#caption").textContent = "QR unavailable. You can still use Copy Link.";
+  }
+}
+document.addEventListener("DOMContentLoaded", () => {
+  qrPending = false;
+  if (dialog.open) updateQR();
+});
+$("#open").addEventListener("click", () => {
+  updateQR();
+  $("#share").hidden = typeof navigator.share !== "function";
+  dialog.showModal();
+});
+$("#close").addEventListener("click", () => dialog.close());
+dialog.addEventListener("click", event => {
+  if (event.target === dialog) dialog.close();
+});
+dialog.addEventListener("close", () => {
+  clearTimeout(timer);
+  $("#toast").textContent = "";
+  $("#open").focus();
+});
+
+// Native dialog handles Escape and inerts the background. Wrap Tab locally.
+dialog.addEventListener("keydown", event => {
+  if (event.key !== "Tab") return;
+  const buttons = dialog.querySelectorAll("button:not([hidden])");
+  const first = buttons[0], last = buttons[buttons.length - 1];
+  if (document.activeElement === (event.shiftKey ? first : last)) {
+    event.preventDefault();
+    (event.shiftKey ? last : first).focus();
+  }
+});
+
+$("#copy").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(PROFILE_URL);
+    notify("Link copied!");
+  } catch {
+    const field = document.createElement("textarea");
+    field.value = PROFILE_URL;
+    dialog.append(field);
+    try {
+      field.select();
+      if (!document.execCommand("copy")) throw Error();
+      notify("Link copied!");
+    } catch {
+      notify("Copy failed. Try the LinkedIn icon on the card.");
+    } finally {
+      field.remove();
+      $("#copy").focus();
+    }
+  }
+});
+$("#share").addEventListener("click", async () => {
+  try {
+    await navigator.share({title:document.title, text:"View " + CONFIG.name + "’s LinkedIn profile", url:PROFILE_URL});
+  } catch (error) {
+    if (error.name !== "AbortError") notify("Sharing unavailable. Try Copy Link.");
+  }
+});
+$("#download").addEventListener("click", () => {
+  const link = document.createElement("a");
+  link.download = CONFIG.name.toLowerCase() + "-profile.png";
+  link.href = canvas.toDataURL("image/png");
+  link.click();
+  notify("QR downloaded!");
+});
+</script>
+</body>
+</html>
